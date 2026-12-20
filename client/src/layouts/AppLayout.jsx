@@ -33,7 +33,7 @@ export default function AppLayout() {
           </div>
         )}
       </div>
-      <nav className="flex-1 overflow-y-auto px-2 py-2 space-y-1">
+      <nav className="flex-1 overflow-y-auto no-scrollbar px-2 py-2 space-y-1">
         <Section label="Dashboard" collapsed={collapsed} />
         <NavItem to="/" end icon={LayoutDashboard} label="Dashboard" collapsed={collapsed} />
         <Section label="Billing" collapsed={collapsed} />

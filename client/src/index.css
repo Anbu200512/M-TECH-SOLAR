@@ -24,6 +24,15 @@ body { margin: 0; background: #f6f8f7; }
   .table-td { @apply px-4 py-3 text-sm text-gray-700 whitespace-nowrap; }
 }
 
+/* Hide visible scrollbars while keeping scroll behavior */
+html, body, .no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+html::-webkit-scrollbar, body::-webkit-scrollbar, .no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
 @media print {
   .no-print { display: none !important; }
   .print-area { margin: 0 !important; padding: 0 !important; box-shadow: none !important; }
