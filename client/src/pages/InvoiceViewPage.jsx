@@ -55,10 +55,10 @@ export default function InvoiceViewPage() {
   return (
     <div className="space-y-4">
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 no-print">
-        <div className="flex items-center gap-3">
-          <Link to="/invoices" className="p-2 rounded-lg hover:bg-gray-100"><ArrowLeft size={18} /></Link>
-          <div>
-            <h1 className="text-2xl font-bold text-gray-800">{inv.invoiceNumber}</h1>
+        <div className="flex items-center gap-3 min-w-0">
+          <Link to="/invoices" className="p-2 rounded-lg hover:bg-gray-100 shrink-0"><ArrowLeft size={18} /></Link>
+          <div className="min-w-0">
+            <h1 className="text-xl sm:text-2xl font-bold text-gray-800 break-all">{inv.invoiceNumber}</h1>
             <p className="text-sm text-gray-500">Invoice details and payment history</p>
           </div>
         </div>

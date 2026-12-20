@@ -98,7 +98,7 @@ export default function AppLayout() {
             </div>
           </div>
         </header>
-        <main className="p-4 sm:p-6">
+        <main className="p-3 sm:p-6 overflow-x-hidden">
           <Outlet />
         </main>
       </div>
